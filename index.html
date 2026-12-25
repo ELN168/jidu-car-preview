@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07080b">
+  <title>極鍍車膜車體美容｜高雄苓雅區 鍍膜・包膜・彩貼・犀牛皮（全預約制）</title>
+  <meta name="description" content="極鍍車膜車體美容位於高雄苓雅區四海街36之1號，Google 5.0星130則評論好評推薦。專精汽車鍍膜、車體包膜、客製彩貼與犀牛皮漆面保護膜，採全預約制專車施工。">
+  <style>
+    :root {
+      --bg-base: #07080b;
+      --bg-surface: #0f1218;
+      --bg-elevated: #161b24;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-gold: rgba(212, 175, 106, 0.34);
+      --text-primary: #f5f6f8;
+      --text-secondary: #a8b1bf;
+      --text-muted: #768090;
+      --gold-light: #f2daa4;
+      --gold-mid: #d4af6a;
+      --gold-dark: #9c7432;
+      --cyan-sheen: #64d2f0;
+      --line-green: #06c755;
+      --line-green-dark: #04a646;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-card: 0 18px 40px rgba(0, 0, 0, 0.45);
+      --max-w: 960px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 82% 0%, rgba(212, 175, 106, 0.14), transparent 42%),
+        radial-gradient(circle at 12% 18%, rgba(100, 210, 240, 0.08), transparent 38%),
+        linear-gradient(180deg, #090b10 0%, #07080b 45%, #0a0d13 100%);
+      color: var(--text-primary);
+      line-height: 1.6;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Fixed Translucent Watermark Layer */
+    .watermark-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      user-select: none;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(4, 1fr);
+      align-items: center;
+      justify-items: center;
+    }
+
+    .watermark-item {
+      font-size: clamp(1.35rem, 5.5vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: 0.32em;
+      color: rgba(255, 255, 255, 0.09);
+      transform: rotate(-28deg);
+      white-space: nowrap;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+
+    .watermark-tag {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      z-index: 9998;
+      pointer-events: none;
+      user-select: none;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: rgba(242, 218, 164, 0.72);
+      background: rgba(10, 12, 18, 0.58);
+      border: 1px solid rgba(212, 175, 106, 0.28);
+      border-radius: 999px;
+      padding: 4px 10px;
+      backdrop-filter: blur(6px);
+    }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 8, 11, 0.78);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 52px;
+      gap: 10px;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+    }
+
+    .brand-emblem {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #222733 0%, #0d1017 100%);
+      border: 1px solid var(--border-gold);
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .brand-emblem::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: linear-gradient(120deg, transparent 35%, rgba(242, 218, 164, 0.5) 50%, transparent 65%);
+      transform: rotate(15deg);
+    }
+
+    .brand-emblem span {
+      position: relative;
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: var(--gold-light);
+      letter-spacing: 0;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 20px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .topbar-meta {
+      font-size: 0.74rem;
+      color: var(--gold-light);
+      background: rgba(212, 175, 106, 0.12);
+      border: 1px solid rgba(212, 175, 106, 0.28);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      margin-right: 76px;
+    }
+
+    /* Hero Section - Tuned for 390x844 First Screen */
+    .hero {
+      padding: 18px 0 34px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+
+    .badge-rating {
+      background: linear-gradient(135deg, rgba(212, 175, 106, 0.22), rgba(212, 175, 106, 0.08));
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+    }
+
+    .badge-booking {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+
+    .hero-title {
+      font-size: clamp(1.95rem, 8.2vw, 3.1rem);
+      line-height: 1.15;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      background: linear-gradient(180deg, #ffffff 10%, #e7d3a7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-top: 2px;
+    }
+
+    .hero-sub {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      max-width: 44ch;
+    }
+
+    /* Pure CSS Automotive Gloss Studio Showcase */
+    .studio-visual {
+      position: relative;
+      height: 152px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      background:
+        radial-gradient(ellipse 75% 48% at 50% 0%, rgba(242, 218, 164, 0.24), transparent 70%),
+        radial-gradient(ellipse 65% 42% at 78% 85%, rgba(100, 210, 240, 0.18), transparent 72%),
+        repeating-linear-gradient(
+          45deg,
+          rgba(255, 255, 255, 0.015) 0px,
+          rgba(255, 255, 255, 0.015) 2px,
+          transparent 2px,
+          transparent 7px
+        ),
+        linear-gradient(160deg, #161b26 0%, #0a0c12 58%, #10141e 100%);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 14px 16px;
+    }
+
+    .studio-lights {
+      position: absolute;
+      top: 14px;
+      left: 10%;
+      right: 10%;
+      height: 3px;
+      display: flex;
+      gap: 10px;
+      opacity: 0.85;
+    }
+
+    .studio-lights span {
+      flex: 1;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+      box-shadow: 0 0 14px rgba(242, 218, 164, 0.55);
+    }
+
+    .studio-floor {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 44px;
+      background: linear-gradient(180deg, rgba(212, 175, 106, 0.06) 0%, rgba(0, 0, 0, 0.55) 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .studio-sheen {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, 0.09) 42%, rgba(100, 210, 240, 0.08) 48%, transparent 64%);
+      pointer-events: none;
+    }
+
+    .car-silhouette {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.75));
+    }
+
+    .studio-caption {
+      position: absolute;
+      left: 14px;
+      bottom: 10px;
+      z-index: 3;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(242, 218, 164, 0.78);
+    }
+
+    .studio-spec {
+      position: absolute;
+      right: 14px;
+      bottom: 10px;
+      z-index: 3;
+      font-size: 0.68rem;
+      color: var(--text-secondary);
+    }
+
+    /* Core Services Quick Strip in Hero */
+    .hero-services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .hero-service-pill {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .hero-service-pill:hover {
+      border-color: var(--border-gold);
+      background: rgba(212, 175, 106, 0.08);
+    }
+
+    .pill-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-coat { background: radial-gradient(circle at 30% 30%, #c6f3ff, #2794b8); box-shadow: 0 0 8px rgba(100, 210, 240, 0.7); }
+    .dot-wrap { background: radial-gradient(circle at 30% 30%, #fff0c7, #c2913d); box-shadow: 0 0 8px rgba(212, 175, 106, 0.7); }
+    .dot-decal { background: radial-gradient(circle at 30% 30%, #ff9d8f, #d1493b); box-shadow: 0 0 8px rgba(209, 73, 59, 0.65); }
+    .dot-ppf { background: radial-gradient(circle at 30% 30%, #ffffff, #8ea4bc); box-shadow: 0 0 8px rgba(200, 220, 240, 0.7); }
+
+    .hero-service-pill strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .hero-service-pill span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    /* Primary CTA Buttons */
+    .cta-group {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: 0.04em;
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      transition: transform 0.16s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-line {
+      background: linear-gradient(135deg, #07d45c 0%, var(--line-green) 55%, var(--line-green-dark) 100%);
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(6, 199, 85, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-line:hover {
+      box-shadow: 0 12px 28px rgba(6, 199, 85, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 12px 16px;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--border-gold);
+      color: var(--gold-light);
+    }
+
+    /* Section Architecture */
+    .section {
+      padding: 36px 0;
+      position: relative;
+    }
+
+    .section + .section {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .section-head {
+      margin-bottom: 20px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-mid);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.38rem, 5.4vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .section-desc {
+      margin-top: 6px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Service Cards with CSS Material Graphics */
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .service-card {
+      background: linear-gradient(180deg, rgba(22, 27, 36, 0.92) 0%, rgba(13, 16, 22, 0.96) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-swatch {
+      height: 74px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 10px 16px;
+    }
+
+    .swatch-coating {
+      background:
+        radial-gradient(circle at 18% 36%, rgba(255, 255, 255, 0.45) 0 2px, transparent 3px),
+        radial-gradient(circle at 26% 62%, rgba(160, 240, 255, 0.55) 0 3px, transparent 4px),
+        radial-gradient(circle at 38% 32%, rgba(255, 255, 255, 0.35) 0 1.5px, transparent 2.5px),
+        radial-gradient(circle at 72% 40%, rgba(100, 210, 240, 0.35), transparent 55%),
+        linear-gradient(125deg, #0b1622 0%, #143247 48%, #0a1018 100%);
+    }
+
+    .swatch-wrap {
+      background:
+        linear-gradient(115deg, rgba(255, 255, 255, 0.22) 0%, transparent 32%, rgba(242, 218, 164, 0.28) 52%, transparent 72%),
+        linear-gradient(135deg, #27231c 0%, #5c4928 45%, #171512 100%);
+    }
+
+    .swatch-decal {
+      background:
+        repeating-linear-gradient(
+          -55deg,
+          rgba(212, 175, 106, 0.22) 0 10px,
+          transparent 10px 22px,
+          rgba(209, 73, 59, 0.22) 22px 28px,
+          transparent 28px 46px
+        ),
+        linear-gradient(135deg, #1b1419 0%, #2a1c20 50%, #101218 100%);
+    }
+
+    .swatch-ppf {
+      background:
+        linear-gradient(125deg, transparent 15%, rgba(255, 255, 255, 0.34) 36%, rgba(173, 216, 255, 0.2) 44%, transparent 62%),
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.03) 0 1px,
+          transparent 1px 12px
+        ),
+        linear-gradient(135deg, #161c26 0%, #283344 50%, #11161f 100%);
+    }
+
+    .swatch-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(7, 8, 11, 0.45);
+      padding: 3px 8px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .swatch-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      letter-spacing: 0.1em;
+    }
+
+    .service-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .service-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .service-body h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .quote-note {
+      font-size: 0.72rem;
+      color: var(--gold-light);
+      background: rgba(212, 175, 106, 0.12);
+      border: 1px solid rgba(212, 175, 106, 0.24);
+      border-radius: 999px;
+      padding: 2px 9px;
+      white-space: nowrap;
+    }
+
+    .service-body p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .service-points {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    .service-points li {
+      font-size: 0.75rem;
+      color: #d4dce7;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 4px 9px;
+      border-radius: 7px;
+    }
+
+    .pricing-disclaimer {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(212, 175, 106, 0.07);
+      border: 1px dashed rgba(212, 175, 106, 0.32);
+      font-size: 0.82rem;
+      color: #dfd0b0;
+      line-height: 1.55;
+    }
+
+    /* Process Timeline */
+    .process-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      position: relative;
+    }
+
+    .process-step {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 14px;
+      align-items: start;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 15px 14px;
+    }
+
+    .step-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, rgba(212, 175, 106, 0.24), rgba(212, 175, 106, 0.06));
+      border: 1px solid var(--border-gold);
+      display: grid;
+      place-items: center;
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: var(--gold-light);
+      letter-spacing: 0.05em;
+    }
+
+    .process-step h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .process-step p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Why Choose Us */
+    .trust-banner {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(212, 175, 106, 0.18), transparent 52%),
+        linear-gradient(145deg, #171c26 0%, #0e1118 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .trust-score {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .trust-score .big-num {
+      font-size: 2.3rem;
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(180deg, #fff5dc 0%, #d4af6a 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .trust-stars {
+      color: #f3c45a;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+    }
+
+    .trust-meta strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    .trust-meta span {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .why-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 3px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--gold-light), var(--gold-dark));
+      opacity: 0.8;
+    }
+
+    .why-card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 5px;
+    }
+
+    .why-card p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Booking Section */
+    .booking-panel {
+      background:
+        radial-gradient(circle at 0% 0%, rgba(6, 199, 85, 0.14), transparent 46%),
+        radial-gradient(circle at 100% 100%, rgba(212, 175, 106, 0.14), transparent 50%),
+        linear-gradient(160deg, #131821 0%, #0b0e14 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .booking-steps {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin: 16px 0 18px;
+    }
+
+    .booking-steps li {
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .booking-steps .b-idx {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(6, 199, 85, 0.18);
+      border: 1px solid rgba(6, 199, 85, 0.45);
+      color: #6df3a2;
+      font-size: 0.76rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .booking-steps strong {
+      color: var(--text-primary);
+    }
+
+    .booking-tips {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .booking-tips strong {
+      color: var(--gold-light);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* Location & Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .contact-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(212, 175, 106, 0.1);
+      border: 1px solid rgba(212, 175, 106, 0.25);
+      display: grid;
+      place-items: center;
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+
+    .info-label {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+
+    .info-value {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .info-sub {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    /* Pure CSS Stylized Map Graphic */
+    .map-graphic {
+      position: relative;
+      min-height: 175px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, transparent 46%, rgba(212, 175, 106, 0.18) 46% 49%, transparent 49%),
+        linear-gradient(0deg, transparent 54%, rgba(212, 175, 106, 0.22) 54% 58%, transparent 58%),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 32px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 32px),
+        radial-gradient(circle at 48% 55%, rgba(212, 175, 106, 0.18), transparent 46%),
+        #0c1017;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .map-pin {
+      width: 42px;
+      height: 42px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      box-shadow: 0 0 0 8px rgba(212, 175, 106, 0.18), 0 10px 20px rgba(0, 0, 0, 0.5);
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+
+    .map-pin::after {
+      content: "";
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #090b10;
+    }
+
+    .map-label {
+      background: rgba(9, 11, 16, 0.85);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      padding: 8px 14px;
+      backdrop-filter: blur(6px);
+    }
+
+    .map-label strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--gold-light);
+    }
+
+    .map-label span {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 26px 0 18px;
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .footer strong {
+      color: var(--text-secondary);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.86rem;
+    }
+
+    /* Fixed Bottom Sticky LINE Booking Bar */
+    .sticky-bottom {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 200;
+      background: rgba(9, 11, 16, 0.9);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .sticky-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .sticky-call {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-width: 68px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-primary);
+      font-size: 0.72rem;
+      font-weight: 700;
+      gap: 2px;
+    }
+
+    .sticky-line {
+      height: 48px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      padding: 0 18px;
+    }
+
+    /* Responsive Enhancements */
+    @media (min-width: 680px) {
+      .watermark-layer {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .topbar-meta {
+        margin-right: 88px;
+      }
+
+      .hero {
+        padding: 40px 0 54px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .studio-visual {
+        height: 280px;
+      }
+
+      .cta-group {
+        grid-template-columns: 1.35fr 0.85fr;
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .process-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Fixed Translucent Proposal Watermark -->
+  <div class="watermark-layer" aria-hidden="true">
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+    <span class="watermark-item">提案預覽</span>
+  </div>
+  <div class="watermark-tag" aria-hidden="true">提案預覽</div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-mini">
+        <span class="brand-emblem" aria-hidden="true"><span>極</span></span>
+        <span>極鍍車膜車體美容</span>
+      </a>
+      <nav class="nav-links" aria-label="頁面導覽">
+        <a href="#services">服務項目</a>
+        <a href="#process">施工流程</a>
+        <a href="#why">為什麼選我們</a>
+        <a href="#booking">預約方式</a>
+        <a href="#contact">門市資訊</a>
+      </nav>
+      <span class="topbar-meta">高雄苓雅・預約制</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section (390x844 First Screen Optimized) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" style="display:grid; gap:12px;">
+          <div class="hero-badges">
+            <span class="badge badge-rating">★ 5.0 星｜130 則車主評論</span>
+            <span class="badge badge-booking">全預約制・專車工藝</span>
+          </div>
+
+          <h1 class="hero-title">極鍍車膜車體美容</h1>
+          <p class="hero-sub">專注高雄在地高規格漆面防護與美學訂製，從細緻前置整平到無痕包邊，為愛車打造歷久彌新的深邃光澤。</p>
+
+          <div class="hero-services" aria-label="主打服務項目">
+            <a href="#services" class="hero-service-pill">
+              <span class="pill-dot dot-coat" aria-hidden="true"></span>
+              <div>
+                <strong>車體鍍膜</strong>
+                <span>極致撥水增豔</span>
+              </div>
+            </a>
+            <a href="#services" class="hero-service-pill">
+              <span class="pill-dot dot-wrap" aria-hidden="true"></span>
+              <div>
+                <strong>全車包膜</strong>
+                <span>質感改色防護</span>
+              </div>
+            </a>
+            <a href="#services" class="hero-service-pill">
+              <span class="pill-dot dot-decal" aria-hidden="true"></span>
+              <div>
+                <strong>客製彩貼</strong>
+                <span>個性拉線設計</span>
+              </div>
+            </a>
+            <a href="#services" class="hero-service-pill">
+              <span class="pill-dot dot-ppf" aria-hidden="true"></span>
+              <div>
+                <strong>犀牛皮保護膜</strong>
+                <span>抗跳石防刮傷</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="cta-group">
+            <a class="btn btn-line" href="https://lin.ee/ZqJf1s1" target="_blank" rel="noopener noreferrer">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+              <span>一鍵 LINE 預約諮詢</span>
+            </a>
+            <a class="btn btn-outline" href="tel:0958860298">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>0958 860 298</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pure CSS + Inline SVG Automotive Studio Visual -->
+        <div class="studio-visual" aria-label="深色車體美容光澤工藝示意">
+          <div class="studio-lights" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="studio-sheen" aria-hidden="true"></div>
+          <div class="studio-floor" aria-hidden="true"></div>
+          <svg class="car-silhouette" viewBox="0 0 420 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="carBody" x1="20" y1="30" x2="395" y2="115" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2c3342"/>
+                <stop offset="42%" stop-color="#141821"/>
+                <stop offset="72%" stop-color="#29241b"/>
+                <stop offset="100%" stop-color="#0f1219"/>
+              </linearGradient>
+              <linearGradient id="glossLine" x1="55" y1="32" x2="365" y2="78" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#64d2f0" stop-opacity="0.15"/>
+                <stop offset="35%" stop-color="#f2daa4" stop-opacity="0.95"/>
+                <stop offset="70%" stop-color="#ffffff" stop-opacity="0.75"/>
+                <stop offset="100%" stop-color="#d4af6a" stop-opacity="0.1"/>
+              </linearGradient>
+              <radialGradient id="wheelGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#d4af6a" stop-opacity="0.5"/>
+                <stop offset="65%" stop-color="#1d222e"/>
+                <stop offset="100%" stop-color="#0a0c11"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="210" cy="119" rx="176" ry="11" fill="#000000" fill-opacity="0.65"/>
+            <path d="M36 96 C40 77 62 67 98 61 L148 36 C175 24 222 23 262 32 L316 55 C348 59 374 68 386 81 C391 87 392 96 385 102 L352 104 C347 86 332 76 315 76 C298 76 283 86 278 104 L142 104 C137 86 122 76 105 76 C88 76 73 86 68 104 L42 103 C36 102 35 99 36 96 Z" fill="url(#carBody)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+            <path d="M150 40 C178 29 220 28 256 36 L296 54 L132 56 Z" fill="#090c12" stroke="rgba(242,218,164,0.28)" stroke-width="1"/>
+            <path d="M58 76 C112 63 238 56 366 72" stroke="url(#glossLine)" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M138 38 C178 25 224 24 266 34" stroke="#f2daa4" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="105" cy="102" r="22" fill="url(#wheelGlow)" stroke="#5b6374" stroke-width="2"/>
+            <circle cx="105" cy="102" r="10" fill="#0d1016" stroke="#d4af6a" stroke-opacity="0.65" stroke-width="1.4"/>
+            <circle cx="315" cy="102" r="22" fill="url(#wheelGlow)" stroke="#5b6374" stroke-width="2"/>
+            <circle cx="315" cy="102" r="10" fill="#0d1016" stroke="#d4af6a" stroke-opacity="0.65" stroke-width="1.4"/>
+            <path d="M358 74 L382 78 L377 84 L355 80 Z" fill="#f2daa4" fill-opacity="0.88"/>
+            <path d="M40 82 L58 79 L56 85 L39 87 Z" fill="#e0564b" fill-opacity="0.85"/>
+          </svg>
+          <span class="studio-caption">DETAILING &amp; FILM CRAFT</span>
+          <span class="studio-spec">極致光澤・精工包覆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">OUR SERVICES</span>
+          <h2 class="section-title">四大核心車體工藝</h2>
+          <p class="section-desc">針對不同用車環境與美學需求，提供完整漆面防護與視覺訂製方案。</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-swatch swatch-coating" aria-hidden="true">
+              <span class="swatch-label">CERAMIC COATING</span>
+              <span class="swatch-num">01</span>
+            </div>
+            <div class="service-body">
+              <div class="service-title-row">
+                <h3>車體鍍膜</h3>
+                <span class="quote-note">客製評估報價</span>
+              </div>
+              <p>透過徹底除鐵粉、柏油與漆面整平拋光，於車漆表層形成緻密防護塗層，大幅提升漆面通透亮度與疏水抗污效果，讓日常洗車保養更輕鬆省力。</p>
+              <ul class="service-points">
+                <li>深邃鏡面增豔</li>
+                <li>強效撥水抗污</li>
+                <li>隔絕酸雨紫外線</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-swatch swatch-wrap" aria-hidden="true">
+              <span class="swatch-label">COLOR WRAP FILM</span>
+              <span class="swatch-num">02</span>
+            </div>
+            <div class="service-body">
+              <div class="service-title-row">
+                <h3>車體包膜</h3>
+                <span class="quote-note">客製評估報價</span>
+              </div>
+              <p>無須重新烤漆即可為愛車換上全新風格，涵蓋亮面、消光、金屬緞面等多元色系質感。精細包邊收尾呈現近似原廠烤漆般的服貼度，同時保留原漆價值。</p>
+              <ul class="service-points">
+                <li>多元色卡質感</li>
+                <li>細膩收邊工藝</li>
+                <li>保護原廠車漆</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-swatch swatch-decal" aria-hidden="true">
+              <span class="swatch-label">CUSTOM DECALS</span>
+              <span class="swatch-num">03</span>
+            </div>
+            <div class="service-body">
+              <div class="service-title-row">
+                <h3>個性彩貼</h3>
+                <span class="quote-note">客製評估報價</span>
+              </div>
+              <p>無論是俐落賽道線條、局部撞色點綴、黑化套件風格或專屬車身視覺拉花，皆可依車身鈑件線條比例量身溝通貼附，展現獨一無二的車主品味。</p>
+              <ul class="service-points">
+                <li>車身線條拉花</li>
+                <li>局部風格黑化</li>
+                <li>專屬視覺客製</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-swatch swatch-ppf" aria-hidden="true">
+              <span class="swatch-label">PAINT PROTECTION FILM</span>
+              <span class="swatch-num">04</span>
+            </div>
+            <div class="service-body">
+              <div class="service-title-row">
+                <h3>犀牛皮（漆面保護膜）</h3>
+                <span class="quote-note">客製評估報價</span>
+              </div>
+              <p>專為高速行駛與日常停車風險設計的高韌性透明保護膜，有效緩衝跳石衝擊、細紋刮傷與蟲屍鳥糞侵蝕，可選配全車或迎風面重點區域施工。</p>
+              <ul class="service-points">
+                <li>抗跳石防細紋</li>
+                <li>高透光不失真</li>
+                <li>全車／迎風面客製</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="pricing-disclaimer">
+          <strong>報價說明：</strong>因各車款尺碼、鈑件複雜度、原漆狀況及選用膜料／鍍膜等級不同，本店不提供制式套裝價目表。歡迎透過 LINE 傳送車款與需求，由專人一對一評估透明報價。
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">WORKFLOW</span>
+          <h2 class="section-title">嚴謹施工流程</h2>
+          <p class="section-desc">每一道工序皆不趕工、不省略，確保完工質感經得起近距離檢視。</p>
+        </div>
+
+        <div class="process-list">
+          <div class="process-step">
+            <div class="step-badge">01</div>
+            <div>
+              <h3>線上諮詢與車況評估</h3>
+              <p>透過 LINE 確認車型、停放環境與保護需求，建議合適的鍍膜、包膜或犀牛皮方案並排定專屬工期。</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-badge">02</div>
+            <div>
+              <h3>深層潔淨與漆面前置</h3>
+              <p>進行全車細部清潔、去鐵粉柏油與漆面瑕疵檢視整平，確保附著基底潔淨無殘留。</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-badge">03</div>
+            <div>
+              <h3>專注施工與細節收邊</h3>
+              <p>依項目執行精準塗層堆疊或膜料貼合，講究接縫折角與收邊順暢度，守護每一處車身折線。</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-badge">04</div>
+            <div>
+              <h3>多角度驗車與養護說明</h3>
+              <p>完工後逐區檢視光澤與邊角細節，交車時完整說明後續洗車維護重點，讓效果持久如新。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">WHY CHOOSE US</span>
+          <h2 class="section-title">為什麼車主選擇極鍍車膜</h2>
+          <p class="section-desc">把每一台進廠的愛車，都當作自己的作品細心對待。</p>
+        </div>
+
+        <div class="trust-banner">
+          <div class="trust-score">
+            <span class="big-num">5.0</span>
+            <div>
+              <div class="trust-stars" aria-label="滿分五顆星">★★★★★</div>
+              <div style="font-size:0.78rem; color:var(--text-secondary);">累計 130 則真實評論</div>
+            </div>
+          </div>
+          <div class="trust-meta">
+            <strong>高雄在地高口碑肯定</strong>
+            <span>零妥協的細節要求，來自百位以上車主的實際交車回饋</span>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <h3>全預約制・專車專心施工</h3>
+            <p>控管每日接車數量，不為追求翻台率而壓縮工時，讓每台車都能獲得充足的前置整備與細修時間。</p>
+          </div>
+          <div class="why-card">
+            <h3>鍍膜與貼膜一站式整合</h3>
+            <p>同步精通鍍膜、全車包膜、個性彩貼與犀牛皮施工，能依車主習慣規劃最實用的複合式保護搭配。</p>
+          </div>
+          <div class="why-card">
+            <h3>細節收邊・近看依然俐落</h3>
+            <p>重視車門縫、轉角與燈具周圍等關鍵細節，致力減少接縫外露與起翹風險，兼顧美觀與耐用度。</p>
+          </div>
+          <div class="why-card">
+            <h3>透明溝通・依需求建議</h3>
+            <p>不強迫推銷不必要的項目，依據您的預算方向、停車環境與用車頻率，給出清楚務實的施工建議。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">RESERVATION</span>
+          <h2 class="section-title">全預約制・快速預約方式</h2>
+          <p class="section-desc">為確保施工品質與專屬接待時間，來店評估或施工請先預約。</p>
+        </div>
+
+        <div class="booking-panel">
+          <div class="hero-badges">
+            <span class="badge badge-rating">一對一 LINE 專人回覆</span>
+            <span class="badge badge-booking">先評估・再安排檔期</span>
+          </div>
+
+          <ol class="booking-steps">
+            <li>
+              <span class="b-idx">1</span>
+              <div><strong>點擊加入官方 LINE：</strong>直接線上與技師團隊聯繫，省去現場等候時間。</div>
+            </li>
+            <li>
+              <span class="b-idx">2</span>
+              <div><strong>提供車款與服務需求：</strong>告知車型、預計施作項目（鍍膜／包膜／彩貼／犀牛皮）與偏好日期。</div>
+            </li>
+            <li>
+              <span class="b-idx">3</span>
+              <div><strong>確認評估與預約時段：</strong>回覆透明建議與預估工期，約定時間進廠實車檢視或直接施工。</div>
+            </li>
+          </ol>
+
+          <div class="booking-tips">
+            <strong>建議傳送資訊（加速評估）</strong>
+            車款年份 ／ 想要施作的項目 ／ 新車或已行駛車況 ／ 預計安排的時段
+          </div>
+
+          <div class="cta-group">
+            <a class="btn btn-line" href="https://lin.ee/ZqJf1s1" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+              <span>立即透過 LINE 預約</span>
+            </a>
+            <a class="btn btn-outline" href="tel:0958860298">電話洽詢 0958 860 298</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Address & Phone Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">LOCATION &amp; CONTACT</span>
+          <h2 class="section-title">門市地址與聯絡資訊</h2>
+          <p class="section-desc">位於高雄苓雅區，歡迎提前預約來店賞膜與車況討論。</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="info-row">
+              <div class="info-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="info-label">門市地址</div>
+                <div class="info-value">高雄市苓雅區四海街36之1號</div>
+                <div class="info-sub">來店前建議先透過 LINE 確認預約時段</div>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="info-label">聯絡電話</div>
+                <div class="info-value"><a href="tel:0958860298">0958 860 298</a></div>
+                <div class="info-sub">施工中若未即時接聽，歡迎直接留訊 LINE</div>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div>
+                <div class="info-label">服務模式</div>
+                <div class="info-value">全預約制・鍍膜／包膜／彩貼／犀牛皮</div>
+                <div class="info-sub">Google 5.0 星（130 則評論）</div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E6%B5%B7%E8%A1%9736%E4%B9%8B1%E8%99%9F" target="_blank" rel="noopener noreferrer">開啟地圖導航</a>
+              <a class="btn btn-outline" href="tel:0958860298">撥打預約電話</a>
+            </div>
+          </div>
+
+          <a class="map-graphic" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E6%B5%B7%E8%A1%9736%E4%B9%8B1%E8%99%9F" target="_blank" rel="noopener noreferrer" aria-label="在 Google 地圖查看高雄市苓雅區四海街36之1號">
+            <span class="map-pin" aria-hidden="true"></span>
+            <div class="map-label">
+              <strong>極鍍車膜車體美容</strong>
+              <span>高雄苓雅區四海街36之1號・點擊導航</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>極鍍車膜車體美容</strong>
+      <div>高雄市苓雅區四海街36之1號 ｜ 0958 860 298 ｜ 全預約制</div>
+    </div>
+  </footer>
+
+  <!-- Fixed Bottom LINE Booking CTA -->
+  <div class="sticky-bottom" role="region" aria-label="快速預約列">
+    <div class="sticky-inner">
+      <a class="sticky-call" href="tel:0958860298" aria-label="撥打電話 0958 860 298">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>致電</span>
+      </a>
+      <a class="btn btn-line sticky-line" href="https://lin.ee/ZqJf1s1" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        <span>LINE 預約・免費評估</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
